@@ -207,6 +207,13 @@ for page_path in output.rglob("*.html"):
     page_path.write_text(markup, encoding="utf-8")
 
 # Content-version local scripts/styles so updated HTML cannot reuse older cached code.
+# Reviewed portal changes belong to this deployment repository. The immutable
+# upstream/main platform is neither patched nor committed by this build.
+for relative in ("store-catalog.js",):
+    overlay = Path("overlays") / relative
+    if overlay.is_file():
+        shutil.copyfile(overlay, output / relative)
+
 import hashlib
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 asset_ref = re.compile(r"(<(?:script|link)\b[^>]*?\b(?:src|href)=[\"'])([^\"']+)([\"'])", re.I)
