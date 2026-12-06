@@ -1,0 +1,6 @@
+upstream/
+_site/
+portal-audit-output/
+test-evidence/
+__pycache__/
+*.pyc

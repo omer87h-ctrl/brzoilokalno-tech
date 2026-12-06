@@ -3,7 +3,7 @@ on:
   push:
     branches: [work/grad-visual-history]
   pull_request:
-    paths: ['igra/**', 'scripts/*grad*', 'scripts/build_tech.py', '.github/workflows/verify-grad.yml', '.github/workflows/deploy-tech.yml']
+    paths: ['overlays/**', 'scripts/*store*', 'scripts/fetch_pinned_tech.py', 'igra/**', 'scripts/*grad*', 'scripts/build_tech.py', '.github/workflows/verify-grad.yml', '.github/workflows/deploy-tech.yml']
 permissions:
   contents: read
 jobs:
@@ -35,6 +35,11 @@ jobs:
           node scripts/test_grad_career.cjs
           node scripts/test_grad_history.cjs
           node scripts/test_grad_fieldwork.cjs
+      - name: Verify catalog metadata and bounded real browser rendering
+        run: |
+          python -m pip install playwright==1.62.0
+          python scripts/audit_store.py --output test-evidence/store-metadata.json
+          TEZ_CHROME="$(command -v google-chrome)" python scripts/test_store_browser.py
       - name: Real Chrome gameplay, mobile, storage, downloads and sharing
         shell: bash
         run: |
@@ -50,10 +55,14 @@ jobs:
           TEZ_CHROME="$(command -v google-chrome)" node scripts/test_grad_mobile.cjs
           TEZ_CHROME="$(command -v google-chrome)" node scripts/test_grad_world_browser.cjs
           TEZ_CHROME="$(command -v google-chrome)" node scripts/test_grad_fieldwork_browser.cjs
+          TEZ_CHROME="$(command -v google-chrome)" TECH_AUDIT_ORIGIN=http://127.0.0.1:4173 TECH_AUDIT_COMPACT=1 TECH_AUDIT_ENFORCE=1 node scripts/portal-audit.cjs
       - name: Preserve real game evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: grad-majstora-browser
-          path: grad-evidence/
+          path: |
+            grad-evidence/
+            test-evidence/
+            portal-audit-output/
           retention-days: 7

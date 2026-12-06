@@ -1,0 +1,269 @@
+{
+  "format": "bl-tech.store-metadata-audit/1",
+  "checkedAt": "2026-12-06T11:21:26.802897+00:00",
+  "sourceSHA256": "fc5776cadbbcb159f6fe4172398b65cfa8315a4665ef3371387ebf9ca7d80c9b",
+  "recordCount": 27,
+  "structuralValidation": "passed",
+  "independentlyVerifiedRecords": 0,
+  "liveProbe": true,
+  "installersDownloaded": 0,
+  "published": false,
+  "records": [
+    {
+      "id": "external-1",
+      "canonicalURL": "https://www.blender.org/download",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "not-confirmed"
+    },
+    {
+      "id": "external-2",
+      "canonicalURL": "https://www.gimp.org/downloads",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "not-confirmed"
+    },
+    {
+      "id": "external-3",
+      "canonicalURL": "https://krita.org/en/download",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "not-confirmed"
+    },
+    {
+      "id": "external-4",
+      "canonicalURL": "https://inkscape.org/release",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://inkscape.org/release/inkscape-1.4.4"
+    },
+    {
+      "id": "external-5",
+      "canonicalURL": "https://obsproject.com/download",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://obsproject.com/download"
+    },
+    {
+      "id": "external-6",
+      "canonicalURL": "https://www.audacityteam.org/download",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://www.audacityteam.org/download"
+    },
+    {
+      "id": "external-7",
+      "canonicalURL": "https://kdenlive.org/en/download",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "not-confirmed"
+    },
+    {
+      "id": "external-8",
+      "canonicalURL": "https://godotengine.org/download",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://godotengine.org/download"
+    },
+    {
+      "id": "external-9",
+      "canonicalURL": "https://www.libreoffice.org/download/download-libreoffice",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "not-confirmed"
+    },
+    {
+      "id": "external-10",
+      "canonicalURL": "https://www.freecad.org/downloads.php",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://www.freecad.org/download"
+    },
+    {
+      "id": "external-11",
+      "canonicalURL": "https://www.videolan.org/vlc",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://www.videolan.org/vlc"
+    },
+    {
+      "id": "external-12",
+      "canonicalURL": "https://penpot.app/",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://penpot.app/"
+    },
+    {
+      "id": "expanded-1",
+      "canonicalURL": "https://www.mozilla.org/firefox",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://www.firefox.com/"
+    },
+    {
+      "id": "expanded-2",
+      "canonicalURL": "https://www.thunderbird.net/",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://www.thunderbird.net/en-US"
+    },
+    {
+      "id": "expanded-3",
+      "canonicalURL": "https://vscodium.com/",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://vscodium.com/"
+    },
+    {
+      "id": "expanded-4",
+      "canonicalURL": "https://www.scribus.net/",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://www.scribus.net/"
+    },
+    {
+      "id": "expanded-5",
+      "canonicalURL": "https://shotcut.org/",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://shotcut.org/"
+    },
+    {
+      "id": "expanded-6",
+      "canonicalURL": "https://www.openshot.org/",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://www.openshot.org/"
+    },
+    {
+      "id": "expanded-7",
+      "canonicalURL": "https://handbrake.fr/",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://handbrake.fr/"
+    },
+    {
+      "id": "expanded-8",
+      "canonicalURL": "https://www.wireshark.org/download.html",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://www.wireshark.org/download.html"
+    },
+    {
+      "id": "expanded-9",
+      "canonicalURL": "https://keepassxc.org/download",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://keepassxc.org/download"
+    },
+    {
+      "id": "expanded-10",
+      "canonicalURL": "https://joplinapp.org/",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://joplinapp.org/"
+    },
+    {
+      "id": "expanded-11",
+      "canonicalURL": "https://www.darktable.org/install",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "not-confirmed"
+    },
+    {
+      "id": "expanded-12",
+      "canonicalURL": "https://lmms.io/",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://lmms.io/"
+    },
+    {
+      "id": "expanded-13",
+      "canonicalURL": "https://qgis.org/",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://qgis.org/"
+    },
+    {
+      "id": "expanded-14",
+      "canonicalURL": "https://kate-editor.org/get-it",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "not-confirmed"
+    },
+    {
+      "id": "expanded-15",
+      "canonicalURL": "https://kdeconnect.kde.org/",
+      "licenseStatus": "declared-not-independently-verified",
+      "versionStatus": "not-verified",
+      "installerSafety": "not-tested",
+      "availability": "reachable",
+      "httpStatus": 200,
+      "resolvedURL": "https://kdeconnect.kde.org/"
+    }
+  ]
+}

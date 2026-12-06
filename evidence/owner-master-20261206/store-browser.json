@@ -1,0 +1,16 @@
+{
+  "format": "bl-tech.store-browser/1",
+  "passed": true,
+  "realRecordCount": 27,
+  "syntheticCapacityRecords": 15001,
+  "syntheticRecordsPublished": false,
+  "maxRenderedCards": 36,
+  "checks": [
+    "real search and official publisher link",
+    "query survives reload",
+    "honest empty state",
+    "15K synthetic pagination and mobile search"
+  ],
+  "published": false,
+  "errors": []
+}

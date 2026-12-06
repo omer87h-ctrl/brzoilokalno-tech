@@ -1,3 +1,13 @@
 *{box-sizing:border-box}html,body{margin:0;width:1200px;height:630px;overflow:hidden;font-family:system-ui,-apple-system,sans-serif;background:#091625;color:#fff}body{background:linear-gradient(90deg,#071625 7%,#071625d9 34%,#07162508 90%),url('skyline.svg') center right/cover no-repeat}main{padding:55px 70px}.label{font-size:16px;font-weight:800;letter-spacing:4px;color:#8edbff}h1{font-size:111px;line-height:.97;letter-spacing:-7px;margin:32px 0 22px}h1 em{font-style:normal;color:#ffd08a}p{font-size:27px;line-height:1.2;color:#d6e9f5;margin:0 0 27px}.badge{font-size:13px;font-weight:800;letter-spacing:2px;display:inline-block;padding:15px 20px;border-radius:10px;background:#299ad7;color:#061725}footer{font-size:13px;margin-top:32px;color:#bfd8e8}
 
 .share-emblem{position:absolute;right:70px;top:80px;width:320px;height:320px;border-radius:65px;box-shadow:0 25px 80px #0008}
+/* Keep the original 1200x630 export while making the noindex viewer readable. */
+@media(max-width:1199px){
+ html,body{width:100%;height:auto;min-height:630px;overflow-x:hidden}
+ main{padding:32px 24px}
+ .share-emblem{position:static;float:right;width:clamp(90px,26vw,240px);height:auto;margin:0 0 18px 12px;border-radius:20%}
+ h1{font-size:clamp(58px,12vw,111px);letter-spacing:-3px;clear:both}
+ .label{font-size:12px;letter-spacing:2px}
+ .badge{max-width:100%;font-size:11px;letter-spacing:1px;line-height:1.6;padding:12px}
+ footer{line-height:1.6}
+}
